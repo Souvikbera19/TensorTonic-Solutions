@@ -1,5 +1,5 @@
 import numpy as np
-
+import math
 def impute_missing(X: list, strategy: str = "mean") -> np.ndarray:
     """
     Returns a NumPy array with the same shape as X.
